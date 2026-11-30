@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:34:42+00:00",
+  "generated_at": "2026-11-30T22:36:03+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -5705,6 +5705,10 @@
       {
         "date": "2026-11-27",
         "value": 11.208
+      },
+      {
+        "date": "2026-11-30",
+        "value": 11.232
       }
     ],
     "SEKUSDPMI": [
@@ -6787,6 +6791,10 @@
       {
         "date": "2026-11-27",
         "value": 10.22908
+      },
+      {
+        "date": "2026-11-30",
+        "value": 10.31026
       }
     ],
     "USGVB10Y": [
@@ -7880,9 +7888,9 @@
       "value": 5.1784
     },
     "JPGVB10Y": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 2.642
+      "value": 2.635
     },
     "KPIF_YOY": {
       "date": "2026-10-01",
@@ -7925,39 +7933,39 @@
       "value": 2.868
     },
     "SEKCHFPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 12.23982
+      "value": 12.27139
     },
     "SEKDKKPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 1.49966
+      "value": 1.50289
     },
     "SEKEURPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 11.208
+      "value": 11.232
     },
     "SEKGBPPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 13.42211
+      "value": 13.45311
     },
     "SEKKIX92": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 123.09272
+      "value": 123.53326
     },
     "SEKNOKPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 1.04895
+      "value": 1.0484
     },
     "SEKUSDPMI": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "Sveriges riksbank",
-      "value": 10.22908
+      "value": 10.31026
     },
     "SEMB2YCACOMB": {
       "date": "2026-11-27",
@@ -7982,35 +7990,35 @@
   },
   "note": "Verifierade startvärden för valutor (13 nov 2026) och inflation (okt 2026). Övriga värden hämtas vid första schemalagda körningen.",
   "omxs30": {
-    "change_percent": 0.8045,
+    "change_percent": 0.3175,
     "previous_close": 3297.69,
-    "price": 3324.22,
-    "price_time": "2026-11-30T08:37:34+00:00",
+    "price": 3308.16,
+    "price_time": "2026-11-30T16:35:02+00:00",
     "source": "Yahoo Finance (fördröjd; inofficiellt gränssnitt)",
     "symbol": "^OMX"
   },
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-11-30T08:34:42+00:00",
+      "last_success": "2026-11-30T22:36:03+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-11-30T08:34:42+00:00",
+      "last_success": "2026-11-30T22:36:03+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-11-30T08:34:42+00:00",
+      "last_success": "2026-11-30T22:36:03+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-11-30T08:34:42+00:00",
+      "last_success": "2026-11-30T22:36:03+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
