@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T22:42:41+00:00",
+  "generated_at": "2026-12-01T16:11:59+00:00",
   "kind": "scenario_model_not_observed_pump_price",
   "model_version": 2,
   "model_selection": "legacy",
   "fuel": "petrol_95",
   "unit": "SEK/l",
   "includes_taxes": "via weekly reference prices",
-  "estimate_sek_per_l": 16.08,
-  "change_percent": 0.366,
-  "change_reference_date": "2026-11-27",
-  "market_observation_date": "2026-11-30",
+  "estimate_sek_per_l": 16.04,
+  "change_percent": -0.204,
+  "change_reference_date": "2026-11-30",
+  "market_observation_date": "2026-12-01",
   "brent_source": "EIA via FRED (dagligt spotpris)",
   "fx_source": "Sveriges riksbank",
-  "indicative_lower_sek_per_l": 15.26,
-  "indicative_upper_sek_per_l": 16.9,
+  "indicative_lower_sek_per_l": 15.22,
+  "indicative_upper_sek_per_l": 16.86,
   "indicative_band_sek_per_l": 0.82,
   "rolling_backtest_mae_sek_per_l": 0.55,
   "rolling_backtest_mae_refined_sek_per_l": 0.64,
@@ -24,9 +24,9 @@
   "reference_brent_usd_per_barrel": 91.8,
   "reference_smoothed_brent_usd_per_barrel": 91.8,
   "brent_latest_date": "2026-11-24",
-  "reference_usdsek": 10.31026,
-  "usdsek_latest_date": "2026-11-30",
-  "eursek_latest_date": "2026-11-30",
+  "reference_usdsek": 10.26497,
+  "usdsek_latest_date": "2026-12-01",
+  "eursek_latest_date": "2026-12-01",
   "calibration_weeks": 10,
   "sensitivity_training_weeks": 30,
   "calibration_offset_sek_per_l": 8.63376,
@@ -34,10 +34,6 @@
   "litres_per_barrel": 158.9873,
   "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
   "recent_history": [
-    {
-      "date": "2026-10-26",
-      "value": 18.66
-    },
     {
       "date": "2026-10-27",
       "value": 18.35
@@ -137,6 +133,10 @@
     {
       "date": "2026-11-30",
       "value": 16.08
+    },
+    {
+      "date": "2026-12-01",
+      "value": 16.04
     }
   ],
   "sources": [
@@ -156,21 +156,21 @@
   "method": "Ankrar till senaste officiella svenska EU-veckopriset och väger samman med 10-veckors medianavvikelse; beräknar separat, regulariserad Brent/SEK-känslighet för bensin och diesel. Jämför mot äldre medianmodell på tidigare, ej använda EU-veckor och väljer den enklare om den nya visar mer än 5 procent högre historiskt fel.",
   "disclaimer": "Modellestimat, inte uppmätt stationspris eller ett statistiskt konfidensintervall. Oljepriset och valutor kan vara fördröjda. Lokal konkurrens, skatter, raffineringsmarginaler, biodrivmedelsinblandning och prissättningsfördröjningar modelleras inte fullständigt.",
   "diesel_model": {
-    "generated_at": "2026-11-30T22:42:41+00:00",
+    "generated_at": "2026-12-01T16:11:59+00:00",
     "kind": "scenario_model_not_observed_pump_price",
     "model_version": 2,
     "model_selection": "anchored",
     "fuel": "diesel",
     "unit": "SEK/l",
     "includes_taxes": "via weekly reference prices",
-    "estimate_sek_per_l": 20.74,
-    "change_percent": 0.234,
-    "change_reference_date": "2026-11-27",
-    "market_observation_date": "2026-11-30",
+    "estimate_sek_per_l": 20.71,
+    "change_percent": -0.131,
+    "change_reference_date": "2026-11-30",
+    "market_observation_date": "2026-12-01",
     "brent_source": "EIA via FRED (dagligt spotpris)",
     "fx_source": "Sveriges riksbank",
-    "indicative_lower_sek_per_l": 19.69,
-    "indicative_upper_sek_per_l": 21.79,
+    "indicative_lower_sek_per_l": 19.66,
+    "indicative_upper_sek_per_l": 21.76,
     "indicative_band_sek_per_l": 1.05,
     "rolling_backtest_mae_sek_per_l": 0.7,
     "rolling_backtest_mae_refined_sek_per_l": 0.7,
@@ -181,9 +181,9 @@
     "reference_brent_usd_per_barrel": 91.8,
     "reference_smoothed_brent_usd_per_barrel": 91.8,
     "brent_latest_date": "2026-11-24",
-    "reference_usdsek": 10.31026,
-    "usdsek_latest_date": "2026-11-30",
-    "eursek_latest_date": "2026-11-30",
+    "reference_usdsek": 10.26497,
+    "usdsek_latest_date": "2026-12-01",
+    "eursek_latest_date": "2026-12-01",
     "calibration_weeks": 10,
     "sensitivity_training_weeks": 30,
     "calibration_offset_sek_per_l": 15.31008,
@@ -191,10 +191,6 @@
     "litres_per_barrel": 158.9873,
     "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
     "recent_history": [
-      {
-        "date": "2026-10-26",
-        "value": 22.88
-      },
       {
         "date": "2026-10-27",
         "value": 22.62
@@ -294,6 +290,10 @@
       {
         "date": "2026-11-30",
         "value": 20.74
+      },
+      {
+        "date": "2026-12-01",
+        "value": 20.71
       }
     ],
     "sources": [
