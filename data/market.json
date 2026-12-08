@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:24:08+00:00",
+  "generated_at": "2026-12-08T18:26:19+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -1077,6 +1077,10 @@
       {
         "date": "2026-12-04",
         "value": 3.2289
+      },
+      {
+        "date": "2026-12-07",
+        "value": 3.2249
       }
     ],
     "KPIF_YOY": [
@@ -2451,6 +2455,10 @@
       {
         "date": "2026-12-07",
         "value": 2.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 2.0
       }
     ],
     "SEGVB10YC": [
@@ -3529,6 +3537,10 @@
       {
         "date": "2026-12-04",
         "value": 2.999
+      },
+      {
+        "date": "2026-12-07",
+        "value": 2.975
       }
     ],
     "SEGVB2YC": [
@@ -4607,6 +4619,10 @@
       {
         "date": "2026-12-04",
         "value": 2.729
+      },
+      {
+        "date": "2026-12-07",
+        "value": 2.736
       }
     ],
     "SEKEURPMI": [
@@ -5689,6 +5705,10 @@
       {
         "date": "2026-12-07",
         "value": 11.214
+      },
+      {
+        "date": "2026-12-08",
+        "value": 11.2315
       }
     ],
     "SEKUSDPMI": [
@@ -6771,6 +6791,10 @@
       {
         "date": "2026-12-07",
         "value": 10.32121
+      },
+      {
+        "date": "2026-12-08",
+        "value": 10.35543
       }
     ],
     "USGVB10Y": [
@@ -7845,24 +7869,28 @@
       {
         "date": "2026-12-04",
         "value": 5.016
+      },
+      {
+        "date": "2026-12-07",
+        "value": 5.0
       }
     ]
   },
   "indicators": {
     "DEGVB10Y": {
-      "date": "2026-12-04",
-      "source": "Sveriges riksbank",
-      "value": 3.2289
-    },
-    "GBGVB10Y": {
-      "date": "2026-12-04",
-      "source": "Sveriges riksbank",
-      "value": 5.1774
-    },
-    "JPGVB10Y": {
       "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.738
+      "value": 3.2249
+    },
+    "GBGVB10Y": {
+      "date": "2026-12-07",
+      "source": "Sveriges riksbank",
+      "value": 5.1466
+    },
+    "JPGVB10Y": {
+      "date": "2026-12-08",
+      "source": "Sveriges riksbank",
+      "value": 2.687
     },
     "KPIF_YOY": {
       "date": "2026-10-01",
@@ -7875,122 +7903,122 @@
       "value": 0.9
     },
     "NOGVB10Y": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 4.2047
+      "value": 4.2099
     },
     "SECBREPOEFF": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
       "value": 2.0
     },
     "SEGVB10YC": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.999
+      "value": 2.975
     },
     "SEGVB2YC": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.729
+      "value": 2.736
     },
     "SEGVB5YC": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.804
+      "value": 2.796
     },
     "SEGVB7YC": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.875
+      "value": 2.857
     },
     "SEKCHFPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 12.11146
+      "value": 12.10552
     },
     "SEKDKKPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 1.50052
+      "value": 1.50276
     },
     "SEKEURPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 11.214
+      "value": 11.2315
     },
     "SEKGBPPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 13.40265
+      "value": 13.45251
     },
     "SEKKIX92": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 123.38698
+      "value": 123.58501
     },
     "SEKNOKPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 1.04375
+      "value": 1.05011
     },
     "SEKUSDPMI": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Sveriges riksbank",
-      "value": 10.32121
+      "value": 10.35543
     },
     "SEMB2YCACOMB": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 3.04
+      "value": 3.026
     },
     "SEMB5YCACOMB": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 3.325
+      "value": 3.315
     },
     "SETB3MBENCH": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 2.164
+      "value": 2.174
     },
     "USGVB10Y": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "Sveriges riksbank",
-      "value": 5.016
+      "value": 5.0
     }
   },
   "note": "Verifierade startvärden för valutor (13 nov 2026) och inflation (okt 2026). Övriga värden hämtas vid första schemalagda körningen.",
   "omxs30": {
-    "change_percent": -0.0651,
-    "previous_close": 3359.21,
-    "price": 3357.02,
-    "price_time": "2026-12-07T16:35:02+00:00",
+    "change_percent": -0.1149,
+    "previous_close": 3357.02,
+    "price": 3353.16,
+    "price_time": "2026-12-08T16:35:00+00:00",
     "source": "Yahoo Finance (fördröjd; inofficiellt gränssnitt)",
     "symbol": "^OMX"
   },
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-08T04:24:08+00:00",
+      "last_success": "2026-12-08T18:26:19+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-08T04:24:08+00:00",
+      "last_success": "2026-12-08T18:26:19+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-08T04:24:08+00:00",
+      "last_success": "2026-12-08T18:26:19+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-12-08T04:24:08+00:00",
+      "last_success": "2026-12-08T18:26:19+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
