@@ -1,6 +1,6 @@
 {
   "status": "unavailable",
-  "generated_at": "2026-12-08T18:32:57+00:00",
+  "generated_at": "2026-12-09T05:52:36+00:00",
   "kind": "scenario_model_not_observed_pump_price",
   "reason": "Current oil or currency data too old (>7 days)"
 }
