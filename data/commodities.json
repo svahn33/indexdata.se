@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:10:31+00:00",
+  "generated_at": "2026-12-19T17:07:44+00:00",
   "history": {
     "aluminum": [
       {
@@ -8349,43 +8349,43 @@
     },
     "power_se1": {
       "date": "2026-12-19",
-      "end": "2026-12-19T13:15:00+01:00",
+      "end": "2026-12-19T18:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-19T13:00:00+01:00",
+      "start": "2026-12-19T18:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 33.802,
-      "value_vat": 42.253
+      "value": 57.936,
+      "value_vat": 72.42
     },
     "power_se2": {
       "date": "2026-12-19",
-      "end": "2026-12-19T13:15:00+01:00",
+      "end": "2026-12-19T18:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-19T13:00:00+01:00",
+      "start": "2026-12-19T18:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 35.469,
-      "value_vat": 44.336
+      "value": 65.542,
+      "value_vat": 81.927
     },
     "power_se3": {
       "date": "2026-12-19",
-      "end": "2026-12-19T13:15:00+01:00",
+      "end": "2026-12-19T18:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-19T13:00:00+01:00",
+      "start": "2026-12-19T18:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 104.672,
-      "value_vat": 130.84
+      "value": 137.046,
+      "value_vat": 171.308
     },
     "power_se4": {
       "date": "2026-12-19",
-      "end": "2026-12-19T13:15:00+01:00",
+      "end": "2026-12-19T18:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-19T13:00:00+01:00",
+      "start": "2026-12-19T18:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 163.583,
-      "value_vat": 204.478
+      "value": 192.499,
+      "value_vat": 240.624
     },
     "silver": {
       "date": "2026-11-01",
@@ -8418,20 +8418,20 @@
   },
   "sources": {
     "eia": {
-      "count": 0,
-      "last_success": "2026-12-18T22:02:10+00:00",
-      "message": "DCOILBRENTEU: HTTP Error 403: Forbidden; DCOILWTICO: HTTP Error 403: Forbidden; DHHNGSP: HTTP Error 403: Forbidden",
-      "status": "error"
+      "count": 1,
+      "last_success": "2026-12-19T17:07:44+00:00",
+      "message": "DCOILWTICO: HTTP Error 403: Forbidden; DHHNGSP: HTTP Error 403: Forbidden",
+      "status": "partial"
     },
     "power": {
       "count": 4,
-      "last_success": "2026-12-19T12:10:31+00:00",
+      "last_success": "2026-12-19T17:07:44+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "worldbank": {
       "count": 7,
-      "last_success": "2026-12-19T12:10:31+00:00",
+      "last_success": "2026-12-19T17:07:44+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     }
