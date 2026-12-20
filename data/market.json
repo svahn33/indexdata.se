@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-19T21:18:29+00:00",
+  "generated_at": "2026-12-20T04:59:55+00:00",
   "history": {
     "DEGVB10Y": [
-      {
-        "date": "2025-11-19",
-        "value": 2.7106
-      },
       {
         "date": "2025-11-20",
         "value": 2.716
@@ -1385,10 +1381,6 @@
     ],
     "SECBREPOEFF": [
       {
-        "date": "2025-11-19",
-        "value": 1.75
-      },
-      {
         "date": "2025-11-20",
         "value": 1.75
       },
@@ -2474,10 +2466,6 @@
       }
     ],
     "SEGVB10YC": [
-      {
-        "date": "2025-11-19",
-        "value": 2.651
-      },
       {
         "date": "2025-11-20",
         "value": 2.702
@@ -3565,10 +3553,6 @@
     ],
     "SEGVB2YC": [
       {
-        "date": "2025-11-19",
-        "value": 1.99
-      },
-      {
         "date": "2025-11-20",
         "value": 2.007
       },
@@ -4654,10 +4638,6 @@
       }
     ],
     "SEKEURPMI": [
-      {
-        "date": "2025-11-19",
-        "value": 10.992
-      },
       {
         "date": "2025-11-20",
         "value": 10.9995
@@ -5745,10 +5725,6 @@
     ],
     "SEKUSDPMI": [
       {
-        "date": "2025-11-19",
-        "value": 9.48977
-      },
-      {
         "date": "2025-11-20",
         "value": 9.55315
       },
@@ -6834,10 +6810,6 @@
       }
     ],
     "USGVB10Y": [
-      {
-        "date": "2025-11-19",
-        "value": 4.139
-      },
       {
         "date": "2025-11-20",
         "value": 4.086
@@ -8044,25 +8016,25 @@
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-19T21:18:29+00:00",
+      "last_success": "2026-12-20T04:59:55+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-19T21:18:29+00:00",
+      "last_success": "2026-12-20T04:59:55+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-19T21:18:29+00:00",
+      "last_success": "2026-12-20T04:59:55+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-12-19T21:18:29+00:00",
+      "last_success": "2026-12-20T04:59:55+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
