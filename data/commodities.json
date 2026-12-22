@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:39:15+00:00",
+  "generated_at": "2026-12-22T10:16:46+00:00",
   "history": {
     "aluminum": [
       {
@@ -8325,43 +8325,43 @@
     },
     "power_se1": {
       "date": "2026-12-22",
-      "end": "2026-12-22T01:45:00+01:00",
+      "end": "2026-12-22T11:30:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-22T01:30:00+01:00",
+      "start": "2026-12-22T11:15:00+01:00",
       "unit": "öre/kWh",
-      "value": 85.92,
-      "value_vat": 107.4
+      "value": 149.567,
+      "value_vat": 186.959
     },
     "power_se2": {
       "date": "2026-12-22",
-      "end": "2026-12-22T01:45:00+01:00",
+      "end": "2026-12-22T11:30:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-22T01:30:00+01:00",
+      "start": "2026-12-22T11:15:00+01:00",
       "unit": "öre/kWh",
-      "value": 98.58,
-      "value_vat": 123.224
+      "value": 167.868,
+      "value_vat": 209.836
     },
     "power_se3": {
       "date": "2026-12-22",
-      "end": "2026-12-22T01:45:00+01:00",
+      "end": "2026-12-22T11:30:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-22T01:30:00+01:00",
+      "start": "2026-12-22T11:15:00+01:00",
       "unit": "öre/kWh",
-      "value": 135.283,
-      "value_vat": 169.104
+      "value": 184.263,
+      "value_vat": 230.328
     },
     "power_se4": {
       "date": "2026-12-22",
-      "end": "2026-12-22T01:45:00+01:00",
+      "end": "2026-12-22T11:30:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-22T01:30:00+01:00",
+      "start": "2026-12-22T11:15:00+01:00",
       "unit": "öre/kWh",
-      "value": 163.536,
-      "value_vat": 204.42
+      "value": 196.685,
+      "value_vat": 245.857
     },
     "silver": {
       "date": "2026-11-01",
@@ -8395,19 +8395,19 @@
   "sources": {
     "eia": {
       "count": 3,
-      "last_success": "2026-12-22T00:39:15+00:00",
+      "last_success": "2026-12-22T10:16:46+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "power": {
       "count": 4,
-      "last_success": "2026-12-22T00:39:15+00:00",
+      "last_success": "2026-12-22T10:16:46+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "worldbank": {
       "count": 7,
-      "last_success": "2026-12-22T00:39:15+00:00",
+      "last_success": "2026-12-22T10:16:46+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     }
