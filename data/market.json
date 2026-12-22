@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:20:40+00:00",
+  "generated_at": "2026-12-22T00:36:18+00:00",
   "history": {
     "DEGVB10Y": [
-      {
-        "date": "2025-11-21",
-        "value": 2.7035
-      },
       {
         "date": "2025-11-24",
         "value": 2.6925
@@ -1377,10 +1373,6 @@
     ],
     "SECBREPOEFF": [
       {
-        "date": "2025-11-21",
-        "value": 1.75
-      },
-      {
         "date": "2025-11-24",
         "value": 1.75
       },
@@ -2463,10 +2455,6 @@
     ],
     "SEGVB10YC": [
       {
-        "date": "2025-11-21",
-        "value": 2.668
-      },
-      {
         "date": "2025-11-24",
         "value": 2.682
       },
@@ -3545,10 +3533,6 @@
     ],
     "SEGVB2YC": [
       {
-        "date": "2025-11-21",
-        "value": 1.991
-      },
-      {
         "date": "2025-11-24",
         "value": 2.003
       },
@@ -4626,10 +4610,6 @@
       }
     ],
     "SEKEURPMI": [
-      {
-        "date": "2025-11-21",
-        "value": 11.026
-      },
       {
         "date": "2025-11-24",
         "value": 11.006
@@ -5713,10 +5693,6 @@
     ],
     "SEKUSDPMI": [
       {
-        "date": "2025-11-21",
-        "value": 9.57118
-      },
-      {
         "date": "2025-11-24",
         "value": 9.53396
       },
@@ -6798,10 +6774,6 @@
       }
     ],
     "USGVB10Y": [
-      {
-        "date": "2025-11-21",
-        "value": 4.067
-      },
       {
         "date": "2025-11-24",
         "value": 4.031
@@ -7990,35 +7962,35 @@
   },
   "note": "Verifierade startvärden för valutor (13 nov 2026) och inflation (okt 2026). Övriga värden hämtas vid första schemalagda körningen.",
   "omxs30": {
-    "change_percent": 0.5945,
-    "previous_close": 3282.43,
-    "price": 3301.94,
-    "price_time": "2026-12-21T15:23:37+00:00",
+    "change_percent": 1.7894,
+    "previous_close": 3245.44,
+    "price": 3303.51,
+    "price_time": "2026-12-21T16:35:00+00:00",
     "source": "Yahoo Finance (fördröjd; inofficiellt gränssnitt)",
     "symbol": "^OMX"
   },
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-21T15:20:40+00:00",
+      "last_success": "2026-12-22T00:36:18+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-21T15:20:40+00:00",
+      "last_success": "2026-12-22T00:36:18+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-21T15:20:40+00:00",
+      "last_success": "2026-12-22T00:36:18+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-12-21T15:20:40+00:00",
+      "last_success": "2026-12-22T00:36:18+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
