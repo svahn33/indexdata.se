@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:02:07+00:00",
+  "generated_at": "2026-12-23T19:02:23+00:00",
   "history": {
     "aluminum": [
       {
@@ -1543,6 +1543,26 @@
       {
         "date": "2026-12-15",
         "value": 83.33
+      },
+      {
+        "date": "2026-12-16",
+        "value": 85.39
+      },
+      {
+        "date": "2026-12-17",
+        "value": 92.59
+      },
+      {
+        "date": "2026-12-18",
+        "value": 90.39
+      },
+      {
+        "date": "2026-12-21",
+        "value": 92.01
+      },
+      {
+        "date": "2026-12-22",
+        "value": 93.05
       }
     ],
     "copper": [
@@ -3059,6 +3079,26 @@
       {
         "date": "2026-12-15",
         "value": 3.29
+      },
+      {
+        "date": "2026-12-16",
+        "value": 3.55
+      },
+      {
+        "date": "2026-12-17",
+        "value": 3.26
+      },
+      {
+        "date": "2026-12-18",
+        "value": 3.22
+      },
+      {
+        "date": "2026-12-21",
+        "value": 2.99
+      },
+      {
+        "date": "2026-12-22",
+        "value": 2.7
       }
     ],
     "gold": [
@@ -5935,6 +5975,26 @@
       {
         "date": "2026-12-15",
         "value": 77.73
+      },
+      {
+        "date": "2026-12-16",
+        "value": 80.1
+      },
+      {
+        "date": "2026-12-17",
+        "value": 83.67
+      },
+      {
+        "date": "2026-12-18",
+        "value": 83.67
+      },
+      {
+        "date": "2026-12-21",
+        "value": 84.47
+      },
+      {
+        "date": "2026-12-22",
+        "value": 86.64
       }
     ]
   },
@@ -8277,11 +8337,11 @@
       "value": 3093.0
     },
     "brent": {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "frequency": "day",
       "source": "EIA via FRED",
       "unit": "USD/fat",
-      "value": 83.33
+      "value": 93.05
     },
     "copper": {
       "date": "2026-11-01",
@@ -8291,11 +8351,11 @@
       "value": 13109.0
     },
     "gas_us": {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "frequency": "day",
       "source": "EIA via FRED",
       "unit": "USD/MMBtu",
-      "value": 3.29
+      "value": 2.7
     },
     "gold": {
       "date": "2026-11-01",
@@ -8313,43 +8373,43 @@
     },
     "power_se1": {
       "date": "2026-12-23",
-      "end": "2026-12-23T11:15:00+01:00",
+      "end": "2026-12-23T20:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-23T11:00:00+01:00",
+      "start": "2026-12-23T20:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 38.755,
-      "value_vat": 48.444
+      "value": 53.117,
+      "value_vat": 66.397
     },
     "power_se2": {
       "date": "2026-12-23",
-      "end": "2026-12-23T11:15:00+01:00",
+      "end": "2026-12-23T20:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-23T11:00:00+01:00",
+      "start": "2026-12-23T20:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 40.206,
-      "value_vat": 50.258
+      "value": 58.538,
+      "value_vat": 73.173
     },
     "power_se3": {
       "date": "2026-12-23",
-      "end": "2026-12-23T11:15:00+01:00",
+      "end": "2026-12-23T20:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-23T11:00:00+01:00",
+      "start": "2026-12-23T20:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 124.476,
-      "value_vat": 155.595
+      "value": 111.711,
+      "value_vat": 139.639
     },
     "power_se4": {
       "date": "2026-12-23",
-      "end": "2026-12-23T11:15:00+01:00",
+      "end": "2026-12-23T20:15:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2026-12-23T11:00:00+01:00",
+      "start": "2026-12-23T20:00:00+01:00",
       "unit": "öre/kWh",
-      "value": 192.608,
-      "value_vat": 240.759
+      "value": 154.223,
+      "value_vat": 192.779
     },
     "silver": {
       "date": "2026-11-01",
@@ -8373,29 +8433,29 @@
       "value": 281.0
     },
     "wti": {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "frequency": "day",
       "source": "EIA via FRED",
       "unit": "USD/fat",
-      "value": 77.73
+      "value": 86.64
     }
   },
   "sources": {
     "eia": {
       "count": 3,
-      "last_success": "2026-12-23T10:02:07+00:00",
+      "last_success": "2026-12-23T19:02:23+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "power": {
       "count": 4,
-      "last_success": "2026-12-23T10:02:07+00:00",
+      "last_success": "2026-12-23T19:02:23+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "worldbank": {
       "count": 7,
-      "last_success": "2026-12-23T10:02:07+00:00",
+      "last_success": "2026-12-23T19:02:23+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     }
