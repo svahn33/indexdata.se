@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:23:17+00:00",
+  "generated_at": "2026-12-24T18:44:38+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -5741,6 +5741,10 @@
       {
         "date": "2026-12-23",
         "value": 11.2235
+      },
+      {
+        "date": "2026-12-24",
+        "value": 11.238
       }
     ],
     "SEKUSDPMI": [
@@ -6831,6 +6835,10 @@
       {
         "date": "2026-12-23",
         "value": 10.51086
+      },
+      {
+        "date": "2026-12-24",
+        "value": 10.507714
       }
     ],
     "USGVB10Y": [
@@ -7987,9 +7995,9 @@
       "value": 1.50135
     },
     "SEKEURPMI": {
-      "date": "2026-12-23",
-      "source": "Sveriges riksbank",
-      "value": 11.2235
+      "date": "2026-12-24",
+      "source": "Europeiska centralbanken (ECB)",
+      "value": 11.238
     },
     "SEKGBPPMI": {
       "date": "2026-12-23",
@@ -8007,9 +8015,9 @@
       "value": 1.05633
     },
     "SEKUSDPMI": {
-      "date": "2026-12-23",
-      "source": "Sveriges riksbank",
-      "value": 10.51086
+      "date": "2026-12-24",
+      "source": "Europeiska centralbanken (ECB)",
+      "value": 10.507714
     },
     "SEMB2YCACOMB": {
       "date": "2026-12-23",
@@ -8044,25 +8052,25 @@
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-24T10:23:17+00:00",
+      "last_success": "2026-12-24T18:44:38+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-24T10:23:17+00:00",
+      "last_success": "2026-12-24T18:44:38+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-24T10:23:17+00:00",
+      "last_success": "2026-12-24T18:44:38+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-12-24T10:23:17+00:00",
+      "last_success": "2026-12-24T18:44:38+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
