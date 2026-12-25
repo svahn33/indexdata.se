@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T01:23:10+00:00",
+  "generated_at": "2026-12-25T10:35:17+00:00",
   "kind": "scenario_model_not_observed_pump_price",
   "model_version": 2,
   "model_selection": "anchored",
   "fuel": "petrol_95",
   "unit": "SEK/l",
   "includes_taxes": "via weekly reference prices",
-  "estimate_sek_per_l": 17.93,
+  "estimate_sek_per_l": 17.72,
   "change_percent": -0.007,
   "change_reference_date": "2026-12-23",
   "market_observation_date": "2026-12-24",
   "brent_source": "EIA via FRED (dagligt spotpris)",
   "fx_source": "Europeiska centralbanken (ECB)",
-  "indicative_lower_sek_per_l": 16.7,
-  "indicative_upper_sek_per_l": 19.16,
-  "indicative_band_sek_per_l": 1.23,
-  "rolling_backtest_mae_sek_per_l": 0.82,
-  "rolling_backtest_mae_refined_sek_per_l": 0.82,
-  "rolling_backtest_mae_baseline_sek_per_l": 0.9,
+  "indicative_lower_sek_per_l": 16.47,
+  "indicative_upper_sek_per_l": 18.97,
+  "indicative_band_sek_per_l": 1.25,
+  "rolling_backtest_mae_sek_per_l": 0.83,
+  "rolling_backtest_mae_refined_sek_per_l": 0.83,
+  "rolling_backtest_mae_baseline_sek_per_l": 1.05,
   "backtest_weeks": 12,
-  "last_official_observation": "2026-12-14",
-  "latest_official_sek_per_l_approx": 18.22,
+  "last_official_observation": "2026-12-21",
+  "latest_official_sek_per_l_approx": 18.25,
   "reference_brent_usd_per_barrel": 93.05,
   "reference_smoothed_brent_usd_per_barrel": 92.79,
   "brent_latest_date": "2026-12-22",
@@ -29,110 +29,110 @@
   "eursek_latest_date": "2026-12-24",
   "calibration_weeks": 10,
   "sensitivity_training_weeks": 30,
-  "calibration_offset_sek_per_l": 12.22173,
-  "crude_pass_through_multiplier": 0.67588,
+  "calibration_offset_sek_per_l": 12.59923,
+  "crude_pass_through_multiplier": 0.62465,
   "litres_per_barrel": 158.9873,
   "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
   "recent_history": [
     {
       "date": "2026-11-20",
-      "value": 17.81
+      "value": 17.61
     },
     {
       "date": "2026-11-23",
-      "value": 17.78
-    },
-    {
-      "date": "2026-11-24",
-      "value": 17.78
-    },
-    {
-      "date": "2026-11-25",
-      "value": 17.94
-    },
-    {
-      "date": "2026-11-26",
-      "value": 18.02
-    },
-    {
-      "date": "2026-11-27",
-      "value": 18.11
-    },
-    {
-      "date": "2026-11-30",
-      "value": 18.13
-    },
-    {
-      "date": "2026-12-01",
-      "value": 18.08
-    },
-    {
-      "date": "2026-12-02",
-      "value": 18.23
-    },
-    {
-      "date": "2026-12-03",
-      "value": 18.17
-    },
-    {
-      "date": "2026-12-04",
-      "value": 18.1
-    },
-    {
-      "date": "2026-12-07",
-      "value": 17.98
-    },
-    {
-      "date": "2026-12-08",
-      "value": 18.2
-    },
-    {
-      "date": "2026-12-09",
-      "value": 17.99
-    },
-    {
-      "date": "2026-12-10",
-      "value": 17.85
-    },
-    {
-      "date": "2026-12-11",
       "value": 17.59
     },
     {
-      "date": "2026-12-14",
-      "value": 17.55
+      "date": "2026-11-24",
+      "value": 17.59
     },
     {
-      "date": "2026-12-15",
-      "value": 17.54
+      "date": "2026-11-25",
+      "value": 17.73
     },
     {
-      "date": "2026-12-16",
-      "value": 17.63
+      "date": "2026-11-26",
+      "value": 17.81
     },
     {
-      "date": "2026-12-17",
-      "value": 17.87
-    },
-    {
-      "date": "2026-12-18",
-      "value": 17.83
-    },
-    {
-      "date": "2026-12-21",
+      "date": "2026-11-27",
       "value": 17.89
     },
     {
+      "date": "2026-11-30",
+      "value": 17.91
+    },
+    {
+      "date": "2026-12-01",
+      "value": 17.87
+    },
+    {
+      "date": "2026-12-02",
+      "value": 18.0
+    },
+    {
+      "date": "2026-12-03",
+      "value": 17.95
+    },
+    {
+      "date": "2026-12-04",
+      "value": 17.88
+    },
+    {
+      "date": "2026-12-07",
+      "value": 17.77
+    },
+    {
+      "date": "2026-12-08",
+      "value": 17.97
+    },
+    {
+      "date": "2026-12-09",
+      "value": 17.78
+    },
+    {
+      "date": "2026-12-10",
+      "value": 17.65
+    },
+    {
+      "date": "2026-12-11",
+      "value": 17.41
+    },
+    {
+      "date": "2026-12-14",
+      "value": 17.37
+    },
+    {
+      "date": "2026-12-15",
+      "value": 17.36
+    },
+    {
+      "date": "2026-12-16",
+      "value": 17.45
+    },
+    {
+      "date": "2026-12-17",
+      "value": 17.67
+    },
+    {
+      "date": "2026-12-18",
+      "value": 17.64
+    },
+    {
+      "date": "2026-12-21",
+      "value": 17.69
+    },
+    {
       "date": "2026-12-22",
-      "value": 17.94
+      "value": 17.73
     },
     {
       "date": "2026-12-23",
-      "value": 17.93
+      "value": 17.73
     },
     {
       "date": "2026-12-24",
-      "value": 17.93
+      "value": 17.72
     }
   ],
   "sources": [
@@ -152,28 +152,28 @@
   "method": "Ankrar till senaste officiella svenska EU-veckopriset och väger samman med 10-veckors medianavvikelse; beräknar separat, regulariserad Brent/SEK-känslighet för bensin och diesel. Jämför mot äldre medianmodell på tidigare, ej använda EU-veckor och väljer den enklare om den nya visar mer än 5 procent högre historiskt fel.",
   "disclaimer": "Modellestimat, inte uppmätt stationspris eller ett statistiskt konfidensintervall. Oljepriset och valutor kan vara fördröjda. Lokal konkurrens, skatter, raffineringsmarginaler, biodrivmedelsinblandning och prissättningsfördröjningar modelleras inte fullständigt.",
   "diesel_model": {
-    "generated_at": "2026-12-25T01:23:10+00:00",
+    "generated_at": "2026-12-25T10:35:17+00:00",
     "kind": "scenario_model_not_observed_pump_price",
     "model_version": 2,
     "model_selection": "anchored",
     "fuel": "diesel",
     "unit": "SEK/l",
     "includes_taxes": "via weekly reference prices",
-    "estimate_sek_per_l": 22.29,
+    "estimate_sek_per_l": 22.26,
     "change_percent": -0.008,
     "change_reference_date": "2026-12-23",
     "market_observation_date": "2026-12-24",
     "brent_source": "EIA via FRED (dagligt spotpris)",
     "fx_source": "Europeiska centralbanken (ECB)",
-    "indicative_lower_sek_per_l": 21.07,
-    "indicative_upper_sek_per_l": 23.51,
-    "indicative_band_sek_per_l": 1.22,
-    "rolling_backtest_mae_sek_per_l": 0.81,
-    "rolling_backtest_mae_refined_sek_per_l": 0.81,
-    "rolling_backtest_mae_baseline_sek_per_l": 0.98,
+    "indicative_lower_sek_per_l": 21.1,
+    "indicative_upper_sek_per_l": 23.42,
+    "indicative_band_sek_per_l": 1.16,
+    "rolling_backtest_mae_sek_per_l": 0.77,
+    "rolling_backtest_mae_refined_sek_per_l": 0.77,
+    "rolling_backtest_mae_baseline_sek_per_l": 0.94,
     "backtest_weeks": 12,
-    "last_official_observation": "2026-12-14",
-    "latest_official_sek_per_l_approx": 22.11,
+    "last_official_observation": "2026-12-21",
+    "latest_official_sek_per_l_approx": 22.47,
     "reference_brent_usd_per_barrel": 93.05,
     "reference_smoothed_brent_usd_per_barrel": 92.79,
     "brent_latest_date": "2026-12-22",
@@ -182,110 +182,110 @@
     "eursek_latest_date": "2026-12-24",
     "calibration_weeks": 10,
     "sensitivity_training_weeks": 30,
-    "calibration_offset_sek_per_l": 15.35248,
-    "crude_pass_through_multiplier": 0.98657,
+    "calibration_offset_sek_per_l": 15.83187,
+    "crude_pass_through_multiplier": 0.94986,
     "litres_per_barrel": 158.9873,
     "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
     "recent_history": [
       {
         "date": "2026-11-20",
-        "value": 22.12
+        "value": 22.09
       },
       {
         "date": "2026-11-23",
-        "value": 22.08
+        "value": 22.06
       },
       {
         "date": "2026-11-24",
-        "value": 22.07
+        "value": 22.05
       },
       {
         "date": "2026-11-25",
-        "value": 22.3
+        "value": 22.27
       },
       {
         "date": "2026-11-26",
-        "value": 22.42
+        "value": 22.39
       },
       {
         "date": "2026-11-27",
-        "value": 22.55
-      },
-      {
-        "date": "2026-11-30",
-        "value": 22.58
-      },
-      {
-        "date": "2026-12-01",
         "value": 22.51
       },
       {
-        "date": "2026-12-02",
-        "value": 22.73
-      },
-      {
-        "date": "2026-12-03",
-        "value": 22.64
-      },
-      {
-        "date": "2026-12-04",
+        "date": "2026-11-30",
         "value": 22.54
       },
       {
-        "date": "2026-12-07",
-        "value": 22.36
+        "date": "2026-12-01",
+        "value": 22.47
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-02",
         "value": 22.68
       },
       {
+        "date": "2026-12-03",
+        "value": 22.6
+      },
+      {
+        "date": "2026-12-04",
+        "value": 22.5
+      },
+      {
+        "date": "2026-12-07",
+        "value": 22.33
+      },
+      {
+        "date": "2026-12-08",
+        "value": 22.64
+      },
+      {
         "date": "2026-12-09",
-        "value": 22.38
+        "value": 22.34
       },
       {
         "date": "2026-12-10",
-        "value": 22.17
-      },
-      {
-        "date": "2026-12-11",
-        "value": 21.8
-      },
-      {
-        "date": "2026-12-14",
-        "value": 21.73
-      },
-      {
-        "date": "2026-12-15",
-        "value": 21.72
-      },
-      {
-        "date": "2026-12-16",
-        "value": 21.85
-      },
-      {
-        "date": "2026-12-17",
-        "value": 22.2
-      },
-      {
-        "date": "2026-12-18",
         "value": 22.15
       },
       {
+        "date": "2026-12-11",
+        "value": 21.79
+      },
+      {
+        "date": "2026-12-14",
+        "value": 21.72
+      },
+      {
+        "date": "2026-12-15",
+        "value": 21.71
+      },
+      {
+        "date": "2026-12-16",
+        "value": 21.83
+      },
+      {
+        "date": "2026-12-17",
+        "value": 22.17
+      },
+      {
+        "date": "2026-12-18",
+        "value": 22.13
+      },
+      {
         "date": "2026-12-21",
-        "value": 22.24
+        "value": 22.21
       },
       {
         "date": "2026-12-22",
-        "value": 22.3
+        "value": 22.27
       },
       {
         "date": "2026-12-23",
-        "value": 22.29
+        "value": 22.26
       },
       {
         "date": "2026-12-24",
-        "value": 22.29
+        "value": 22.26
       }
     ],
     "sources": [
