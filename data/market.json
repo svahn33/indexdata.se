@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:40:32+00:00",
+  "generated_at": "2026-12-26T21:49:39+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -7996,27 +7996,27 @@
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-26T17:40:32+00:00",
+      "last_success": "2026-12-26T21:49:39+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-26T17:40:32+00:00",
+      "last_success": "2026-12-26T21:49:39+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-26T17:40:32+00:00",
+      "last_success": "2026-12-26T21:49:39+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
-      "count": 1,
+      "count": 0,
       "last_success": "2026-12-26T17:40:32+00:00",
-      "message": "KPI: HTTP Error 404: Not Found",
-      "status": "partial"
+      "message": "KPIF: HTTP Error 400: Bad Request; KPI: HTTP Error 404: Not Found",
+      "status": "error"
     }
   }
 }
