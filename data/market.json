@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:11:11+00:00",
+  "generated_at": "2026-12-26T09:58:37+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -7996,27 +7996,27 @@
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-26T01:11:11+00:00",
+      "last_success": "2026-12-26T09:58:37+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-26T01:11:11+00:00",
+      "last_success": "2026-12-26T09:58:37+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-26T01:11:11+00:00",
+      "last_success": "2026-12-26T09:58:37+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
-      "count": 2,
-      "last_success": "2026-12-26T01:11:11+00:00",
-      "message": "Alla anrop lyckades",
-      "status": "ok"
+      "count": 1,
+      "last_success": "2026-12-26T09:58:37+00:00",
+      "message": "KPIF: HTTP Error 400: Bad Request",
+      "status": "partial"
     }
   }
 }
