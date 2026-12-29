@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:15:48+00:00",
+  "generated_at": "2026-12-29T23:38:29+00:00",
   "history": {
     "DEGVB10Y": [
       {
@@ -7942,8 +7942,8 @@
   },
   "note": "Verifierade startvärden för valutor (13 nov 2026) och inflation (okt 2026). Övriga värden hämtas vid första schemalagda körningen.",
   "omxs30": {
-    "change_percent": 0.1011,
-    "previous_close": 3377.1,
+    "change_percent": 0.4638,
+    "previous_close": 3364.91,
     "price": 3380.52,
     "price_time": "2026-12-29T16:35:00+00:00",
     "source": "Yahoo Finance (fördröjd; inofficiellt gränssnitt)",
@@ -7952,25 +7952,25 @@
   "sources": {
     "ecb": {
       "count": 2,
-      "last_success": "2026-12-29T17:15:48+00:00",
+      "last_success": "2026-12-29T23:38:29+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "omxs30": {
       "count": 1,
-      "last_success": "2026-12-29T17:15:48+00:00",
+      "last_success": "2026-12-29T23:38:29+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "riksbank": {
       "count": 27,
-      "last_success": "2026-12-29T17:15:48+00:00",
+      "last_success": "2026-12-29T23:38:29+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     },
     "scb": {
       "count": 2,
-      "last_success": "2026-12-29T17:15:48+00:00",
+      "last_success": "2026-12-29T23:38:29+00:00",
       "message": "Alla anrop lyckades",
       "status": "ok"
     }
