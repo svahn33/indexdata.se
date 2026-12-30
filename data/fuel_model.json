@@ -1,6 +1,310 @@
 {
-  "status": "unavailable",
-  "generated_at": "2026-12-30T17:03:07+00:00",
+  "generated_at": "2026-12-30T23:41:29+00:00",
   "kind": "scenario_model_not_observed_pump_price",
-  "reason": "Current oil or currency data too old (>7 days)"
+  "model_version": 2,
+  "model_selection": "anchored",
+  "fuel": "petrol_95",
+  "unit": "SEK/l",
+  "includes_taxes": "via weekly reference prices",
+  "estimate_sek_per_l": 17.58,
+  "change_percent": 0.118,
+  "change_reference_date": "2026-12-29",
+  "market_observation_date": "2026-12-30",
+  "brent_source": "EIA via FRED (dagligt spotpris)",
+  "fx_source": "Sveriges riksbank",
+  "indicative_lower_sek_per_l": 16.33,
+  "indicative_upper_sek_per_l": 18.83,
+  "indicative_band_sek_per_l": 1.25,
+  "rolling_backtest_mae_sek_per_l": 0.83,
+  "rolling_backtest_mae_refined_sek_per_l": 0.83,
+  "rolling_backtest_mae_baseline_sek_per_l": 1.05,
+  "backtest_weeks": 12,
+  "last_official_observation": "2026-12-21",
+  "latest_official_sek_per_l_approx": 18.25,
+  "reference_brent_usd_per_barrel": 88.09,
+  "reference_smoothed_brent_usd_per_barrel": 88.595,
+  "brent_latest_date": "2026-12-29",
+  "reference_usdsek": 10.5997,
+  "usdsek_latest_date": "2026-12-30",
+  "eursek_latest_date": "2026-12-30",
+  "calibration_weeks": 10,
+  "sensitivity_training_weeks": 30,
+  "calibration_offset_sek_per_l": 12.59923,
+  "crude_pass_through_multiplier": 0.62465,
+  "litres_per_barrel": 158.9873,
+  "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
+  "recent_history": [
+    {
+      "date": "2026-11-25",
+      "value": 17.73
+    },
+    {
+      "date": "2026-11-26",
+      "value": 17.81
+    },
+    {
+      "date": "2026-11-27",
+      "value": 17.89
+    },
+    {
+      "date": "2026-11-30",
+      "value": 17.91
+    },
+    {
+      "date": "2026-12-01",
+      "value": 17.87
+    },
+    {
+      "date": "2026-12-02",
+      "value": 18.0
+    },
+    {
+      "date": "2026-12-03",
+      "value": 17.95
+    },
+    {
+      "date": "2026-12-04",
+      "value": 17.88
+    },
+    {
+      "date": "2026-12-07",
+      "value": 17.77
+    },
+    {
+      "date": "2026-12-08",
+      "value": 17.97
+    },
+    {
+      "date": "2026-12-09",
+      "value": 17.78
+    },
+    {
+      "date": "2026-12-10",
+      "value": 17.65
+    },
+    {
+      "date": "2026-12-11",
+      "value": 17.41
+    },
+    {
+      "date": "2026-12-14",
+      "value": 17.37
+    },
+    {
+      "date": "2026-12-15",
+      "value": 17.36
+    },
+    {
+      "date": "2026-12-16",
+      "value": 17.45
+    },
+    {
+      "date": "2026-12-17",
+      "value": 17.67
+    },
+    {
+      "date": "2026-12-18",
+      "value": 17.64
+    },
+    {
+      "date": "2026-12-21",
+      "value": 17.69
+    },
+    {
+      "date": "2026-12-22",
+      "value": 17.73
+    },
+    {
+      "date": "2026-12-23",
+      "value": 17.64
+    },
+    {
+      "date": "2026-12-24",
+      "value": 17.61
+    },
+    {
+      "date": "2026-12-28",
+      "value": 17.62
+    },
+    {
+      "date": "2026-12-29",
+      "value": 17.56
+    },
+    {
+      "date": "2026-12-30",
+      "value": 17.58
+    }
+  ],
+  "sources": [
+    {
+      "name": "EU-kommissionen / Oil Bulletin",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+    },
+    {
+      "name": "Brent / EIA via FRED",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
+    {
+      "name": "Valutor / Sveriges riksbank och ECB",
+      "url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/hamta-rantor-och-valutakurser-via-api/"
+    }
+  ],
+  "method": "Ankrar till senaste officiella svenska EU-veckopriset och väger samman med 10-veckors medianavvikelse; beräknar separat, regulariserad Brent/SEK-känslighet för bensin och diesel. Jämför mot äldre medianmodell på tidigare, ej använda EU-veckor och väljer den enklare om den nya visar mer än 5 procent högre historiskt fel.",
+  "disclaimer": "Modellestimat, inte uppmätt stationspris eller ett statistiskt konfidensintervall. Oljepriset och valutor kan vara fördröjda. Lokal konkurrens, skatter, raffineringsmarginaler, biodrivmedelsinblandning och prissättningsfördröjningar modelleras inte fullständigt.",
+  "diesel_model": {
+    "generated_at": "2026-12-30T23:41:29+00:00",
+    "kind": "scenario_model_not_observed_pump_price",
+    "model_version": 2,
+    "model_selection": "anchored",
+    "fuel": "diesel",
+    "unit": "SEK/l",
+    "includes_taxes": "via weekly reference prices",
+    "estimate_sek_per_l": 22.04,
+    "change_percent": 0.143,
+    "change_reference_date": "2026-12-29",
+    "market_observation_date": "2026-12-30",
+    "brent_source": "EIA via FRED (dagligt spotpris)",
+    "fx_source": "Sveriges riksbank",
+    "indicative_lower_sek_per_l": 20.88,
+    "indicative_upper_sek_per_l": 23.2,
+    "indicative_band_sek_per_l": 1.16,
+    "rolling_backtest_mae_sek_per_l": 0.77,
+    "rolling_backtest_mae_refined_sek_per_l": 0.77,
+    "rolling_backtest_mae_baseline_sek_per_l": 0.94,
+    "backtest_weeks": 12,
+    "last_official_observation": "2026-12-21",
+    "latest_official_sek_per_l_approx": 22.47,
+    "reference_brent_usd_per_barrel": 88.09,
+    "reference_smoothed_brent_usd_per_barrel": 88.595,
+    "brent_latest_date": "2026-12-29",
+    "reference_usdsek": 10.5997,
+    "usdsek_latest_date": "2026-12-30",
+    "eursek_latest_date": "2026-12-30",
+    "calibration_weeks": 10,
+    "sensitivity_training_weeks": 30,
+    "calibration_offset_sek_per_l": 15.83187,
+    "crude_pass_through_multiplier": 0.94986,
+    "litres_per_barrel": 158.9873,
+    "market_oil_smoothing": "75 % senaste publicerade Brent + 25 % median av tre publicerade Brent-noteringar",
+    "recent_history": [
+      {
+        "date": "2026-11-25",
+        "value": 22.27
+      },
+      {
+        "date": "2026-11-26",
+        "value": 22.39
+      },
+      {
+        "date": "2026-11-27",
+        "value": 22.51
+      },
+      {
+        "date": "2026-11-30",
+        "value": 22.54
+      },
+      {
+        "date": "2026-12-01",
+        "value": 22.47
+      },
+      {
+        "date": "2026-12-02",
+        "value": 22.68
+      },
+      {
+        "date": "2026-12-03",
+        "value": 22.6
+      },
+      {
+        "date": "2026-12-04",
+        "value": 22.5
+      },
+      {
+        "date": "2026-12-07",
+        "value": 22.33
+      },
+      {
+        "date": "2026-12-08",
+        "value": 22.64
+      },
+      {
+        "date": "2026-12-09",
+        "value": 22.34
+      },
+      {
+        "date": "2026-12-10",
+        "value": 22.15
+      },
+      {
+        "date": "2026-12-11",
+        "value": 21.79
+      },
+      {
+        "date": "2026-12-14",
+        "value": 21.72
+      },
+      {
+        "date": "2026-12-15",
+        "value": 21.71
+      },
+      {
+        "date": "2026-12-16",
+        "value": 21.83
+      },
+      {
+        "date": "2026-12-17",
+        "value": 22.17
+      },
+      {
+        "date": "2026-12-18",
+        "value": 22.13
+      },
+      {
+        "date": "2026-12-21",
+        "value": 22.21
+      },
+      {
+        "date": "2026-12-22",
+        "value": 22.27
+      },
+      {
+        "date": "2026-12-23",
+        "value": 22.13
+      },
+      {
+        "date": "2026-12-24",
+        "value": 22.09
+      },
+      {
+        "date": "2026-12-28",
+        "value": 22.1
+      },
+      {
+        "date": "2026-12-29",
+        "value": 22.01
+      },
+      {
+        "date": "2026-12-30",
+        "value": 22.04
+      }
+    ],
+    "sources": [
+      {
+        "name": "EU-kommissionen / Oil Bulletin",
+        "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+      },
+      {
+        "name": "Brent / EIA via FRED",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      {
+        "name": "Valutor / Sveriges riksbank och ECB",
+        "url": "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/hamta-rantor-och-valutakurser-via-api/"
+      }
+    ],
+    "method": "Ankrar till senaste officiella svenska EU-veckopriset och väger samman med 10-veckors medianavvikelse; beräknar separat, regulariserad Brent/SEK-känslighet för bensin och diesel. Jämför mot äldre medianmodell på tidigare, ej använda EU-veckor och väljer den enklare om den nya visar mer än 5 procent högre historiskt fel.",
+    "disclaimer": "Modellestimat, inte uppmätt stationspris eller ett statistiskt konfidensintervall. Oljepriset och valutor kan vara fördröjda. Lokal konkurrens, skatter, raffineringsmarginaler, biodrivmedelsinblandning och prissättningsfördröjningar modelleras inte fullständigt.",
+    "status": "ok"
+  },
+  "status": "ok"
 }
