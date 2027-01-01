@@ -1,18 +1,9 @@
 {
-  "generated_at": "2026-12-31T23:40:04.259273+00:00",
+  "generated_at": "2027-01-01T06:57:37.155504+00:00",
   "source": "EU EnergyPrices / EU Commission Weekly Oil Bulletin",
   "source_url": "https://www.euenergyprices.eu/en/data",
   "license": "CC BY 4.0",
   "history": [
-    {
-      "date": "2025-06-16",
-      "diesel": {
-        "value_eur_per_l": 1.4711
-      },
-      "petrol": {
-        "value_eur_per_l": 1.4457
-      }
-    },
     {
       "date": "2025-06-23",
       "diesel": {
@@ -723,14 +714,23 @@
       "petrol": {
         "value_eur_per_l": 1.6223
       }
+    },
+    {
+      "date": "2026-12-28",
+      "diesel": {
+        "value_eur_per_l": 2.0021
+      },
+      "petrol": {
+        "value_eur_per_l": 1.6214
+      }
     }
   ],
   "petrol": {
-    "date": "2026-12-21",
-    "value_eur_per_l": 1.6223
+    "date": "2026-12-28",
+    "value_eur_per_l": 1.6214
   },
   "diesel": {
-    "date": "2026-12-21",
-    "value_eur_per_l": 1.9976
+    "date": "2026-12-28",
+    "value_eur_per_l": 2.0021
   }
 }

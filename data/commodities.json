@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:39:58+00:00",
+  "generated_at": "2027-01-01T06:57:28+00:00",
   "history": {
     "aluminum": [
       {
@@ -340,10 +340,6 @@
       }
     ],
     "brent": [
-      {
-        "date": "2025-10-17",
-        "value": 61.23
-      },
       {
         "date": "2025-10-20",
         "value": 60.71
@@ -1892,10 +1888,6 @@
       }
     ],
     "gas_us": [
-      {
-        "date": "2025-10-17",
-        "value": 2.65
-      },
       {
         "date": "2025-10-20",
         "value": 2.99
@@ -4772,10 +4764,6 @@
       }
     ],
     "wti": [
-      {
-        "date": "2025-10-17",
-        "value": 58.3
-      },
       {
         "date": "2025-10-20",
         "value": 58.34
@@ -8349,43 +8337,43 @@
     },
     "power_se1": {
       "date": "2027-01-01",
-      "end": "2027-01-01T00:45:00+01:00",
+      "end": "2027-01-01T08:00:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2027-01-01T00:30:00+01:00",
+      "start": "2027-01-01T07:45:00+01:00",
       "unit": "öre/kWh",
-      "value": 52.029,
-      "value_vat": 65.036
+      "value": 62.284,
+      "value_vat": 77.855
     },
     "power_se2": {
       "date": "2027-01-01",
-      "end": "2027-01-01T00:45:00+01:00",
+      "end": "2027-01-01T08:00:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2027-01-01T00:30:00+01:00",
+      "start": "2027-01-01T07:45:00+01:00",
       "unit": "öre/kWh",
-      "value": 57.196,
-      "value_vat": 71.495
+      "value": 70.383,
+      "value_vat": 87.979
     },
     "power_se3": {
       "date": "2027-01-01",
-      "end": "2027-01-01T00:45:00+01:00",
+      "end": "2027-01-01T08:00:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2027-01-01T00:30:00+01:00",
+      "start": "2027-01-01T07:45:00+01:00",
       "unit": "öre/kWh",
-      "value": 53.927,
-      "value_vat": 67.409
+      "value": 69.349,
+      "value_vat": 86.687
     },
     "power_se4": {
       "date": "2027-01-01",
-      "end": "2027-01-01T00:45:00+01:00",
+      "end": "2027-01-01T08:00:00+01:00",
       "frequency": "quarter",
       "source": "Spotwatts / ENTSO-E",
-      "start": "2027-01-01T00:30:00+01:00",
+      "start": "2027-01-01T07:45:00+01:00",
       "unit": "öre/kWh",
-      "value": 52.916,
-      "value_vat": 66.145
+      "value": 69.08,
+      "value_vat": 86.35
     },
     "silver": {
       "date": "2026-11-01",
@@ -8419,19 +8407,19 @@
   "sources": {
     "eia": {
       "count": 3,
-      "last_success": "2026-12-31T23:39:58+00:00",
+      "last_success": "2027-01-01T06:57:28+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "power": {
       "count": 4,
-      "last_success": "2026-12-31T23:39:58+00:00",
+      "last_success": "2027-01-01T06:57:28+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     },
     "worldbank": {
       "count": 7,
-      "last_success": "2026-12-31T23:39:58+00:00",
+      "last_success": "2027-01-01T06:57:28+00:00",
       "message": "Alla tillgängliga serier uppdaterades",
       "status": "ok"
     }
